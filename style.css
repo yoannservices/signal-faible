@@ -187,3 +187,6 @@ html.ui-mini .ui-menu { top: auto; bottom: calc(100% + 6px); left: auto; right: 
 
 /* ---------- 2026-12-11 : sombre, calme, élégant ---------- */
 :root{--osd-warn:#a9d6c3;--line:rgba(255,255,255,.22);--bitmap:'JetBrains Mono',ui-monospace,monospace}
+
+/* ---------- 2026-12-11 : affichage en jeu allégé ---------- */
+#osd .tr,#osd .bc,#oHdg{display:none!important}

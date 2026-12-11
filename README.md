@@ -1,4 +1,4 @@
-# Signal Faible
+# Drone FPV – Signal Faible
 
 (ancien nom : FPV Racer ; le dossier et l'URL restent `signal-faible`)
 
@@ -38,7 +38,7 @@ Aucune installation : ouvrez `index.html` dans un navigateur, ou servez le dossi
 npx --yes http-server . -p 5180 -c-1 -o
 ```
 
-puis http://localhost:5180/loisirs/signal-faible/
+puis http://localhost:5180/loisirs/drone-fpv-signal-faible/
 
 ## Structure
 
@@ -74,3 +74,7 @@ Résumé de ce que fait le code, tenu à jour à chaque modification : le lire s
 ## Crédits des modèles 3D
 
 Véhicules réels sous licence CC-BY (Sketchfab) : auteurs et licences dans `assets/models/CREDITS.md`.
+
+
+## Interface (2026-12-11)
+Thème sombre et calme (bloc daté à la fin de la feuille de style).

@@ -201,7 +201,7 @@ const UI = (() => {
     menu.hidden = false; refreshCards(); document.body.classList.add('paused');
     document.body.classList.toggle('home', !started);
     showPane('fly');
-    $('#omTitle').textContent = started ? 'Pause' : 'Signal Faible';
+    $('#omTitle').textContent = started ? 'Pause' : 'Drone FPV – Signal Faible';
     $('#goBtn').textContent = started ? 'Continuer' : 'Jouer';
     $('#goBtn').focus({ preventScroll: true });
   }
